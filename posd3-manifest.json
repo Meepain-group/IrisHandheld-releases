@@ -1,11 +1,11 @@
 {
-  "versionCode": 493,
-  "versionName": "0.1.493-posD3",
+  "versionCode": 495,
+  "versionName": "0.1.495-posD3",
   "applicationId": "com.aboutyoucnx.irishandheld.kiosk.d3",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v493/app-posD3-debug.apk",
-  "sha256": "549c8b0da0a815eb165cf23b0ffc58cb4eb5e883aa7f8e82de6a472cdb9c0f91",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v495/app-posD3-debug.apk",
+  "sha256": "fe4395604d1ab3fa2d63a8f745bcc7db61f9f2c239115de12c1ede4d849c5f95",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• หน้าจอพักตู้และหน้าเลือกบริการแบบใหม่ ดูง่ายขึ้น"
+  "changelog": "• ปรับปรุงข้อความหน้าเลือกเครื่อง และความเสถียร"
 }
