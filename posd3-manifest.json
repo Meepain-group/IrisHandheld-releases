@@ -1,11 +1,11 @@
 {
-  "versionCode": 495,
-  "versionName": "0.1.495-posD3",
+  "versionCode": 497,
+  "versionName": "0.1.497-posD3",
   "applicationId": "com.aboutyoucnx.irishandheld.kiosk.d3",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v495/app-posD3-debug.apk",
-  "sha256": "fe4395604d1ab3fa2d63a8f745bcc7db61f9f2c239115de12c1ede4d849c5f95",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v497/app-posD3-debug.apk",
+  "sha256": "27e5586333d36ec2ba7dde5d60fb5592aa002a97c52e860fdc8ba8d37773597f",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• ปรับปรุงข้อความหน้าเลือกเครื่อง และความเสถียร"
+  "changelog": "• ต่อเวลาอบที่ตู้ (ปิดไว้จนเปิดใช้) · หน้าจอใหม่ · แก้ผูกสมาชิกเร็วขึ้น"
 }
