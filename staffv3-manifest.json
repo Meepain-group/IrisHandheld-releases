@@ -1,11 +1,11 @@
 {
-  "versionCode": 491,
-  "versionName": "0.1.491-staffV3",
+  "versionCode": 501,
+  "versionName": "0.1.501-staffV3",
   "applicationId": "com.aboutyoucnx.irishandheld.staff",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/staffv3-v491/app-staffV3-debug.apk",
-  "sha256": "599fbc71a784d813311445253db8d9eff889c2eb2c8f346fe1c36225a96fe43b",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/staffv3-v501/app-staffV3-debug.apk",
+  "sha256": "7ec830b58a3fb45ebfd09a64901a83d2dd58367e990179f4de71107e037cbe84",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• เปลี่ยนชื่อ Service mode เป็น ใช้งานกรณีฉุกเฉิน\n• แจ้งเตือนเมื่อผลการเพิ่มเวลายังไม่ยืนยัน\n• แอปทำงานต่อเนื่องหลังอัปเดต\n• ปรับข้อความหลายจุดให้ชัดขึ้น"
+  "changelog": "• ออเดอร์ LINE ที่ยังไม่จ่าย ให้ลูกค้าชำระใน LINE เท่านั้น\n• เพิ่มเวลาอบ ไม่ต้องรอหน้าจอค้าง\n• ใช้งานกรณีฉุกเฉิน: เครื่องอบเลือกรอบตามราคา\n• ปิดงานที่ทำเสร็จแต่ไม่ได้ผูกเครื่องได้"
 }
