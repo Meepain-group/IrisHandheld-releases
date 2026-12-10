@@ -1,11 +1,11 @@
 {
-  "versionCode": 503,
-  "versionName": "0.1.503-posD3",
+  "versionCode": 507,
+  "versionName": "0.1.507-posD3",
   "applicationId": "com.aboutyoucnx.irishandheld.kiosk.d3",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v503/app-posD3-debug.apk",
-  "sha256": "e5f2ffc6e80dd0dbb2ddc3652b8cece153fd504a6eb933712906a91df0c7e9fc",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v507/app-posD3-debug.apk",
+  "sha256": "7f0f49e55e985136d000b1e8242aebc405a6cad72f1feaf4b1fe3383df4ace7a",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• ปรับปรุงหน้าจ่ายเงินและความเสถียร"
+  "changelog": "• ป้ายประชาสัมพันธ์ใหม่ · ปุ่มย้อนกลับมุมซ้ายล่าง"
 }
