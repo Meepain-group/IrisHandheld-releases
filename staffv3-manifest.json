@@ -1,11 +1,11 @@
 {
-  "versionCode": 501,
-  "versionName": "0.1.501-staffV3",
+  "versionCode": 505,
+  "versionName": "0.1.505-staffV3",
   "applicationId": "com.aboutyoucnx.irishandheld.staff",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/staffv3-v501/app-staffV3-debug.apk",
-  "sha256": "7ec830b58a3fb45ebfd09a64901a83d2dd58367e990179f4de71107e037cbe84",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/staffv3-v505/app-staffV3-debug.apk",
+  "sha256": "79f7b949685783416cd7720e6d4eb490f4023769525b9755bff58b9f71b1d49b",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• ออเดอร์ LINE ที่ยังไม่จ่าย ให้ลูกค้าชำระใน LINE เท่านั้น\n• เพิ่มเวลาอบ ไม่ต้องรอหน้าจอค้าง\n• ใช้งานกรณีฉุกเฉิน: เครื่องอบเลือกรอบตามราคา\n• ปิดงานที่ทำเสร็จแต่ไม่ได้ผูกเครื่องได้"
+  "changelog": "• ปุ่มที่ล็อกอยู่ กดค้าง 2 วินาทีเพื่อปลดล็อกได้ทีละรายการ"
 }
