@@ -1,11 +1,11 @@
 {
-  "versionCode": 509,
-  "versionName": "0.1.509-posD3",
+  "versionCode": 511,
+  "versionName": "0.1.511-posD3",
   "applicationId": "com.aboutyoucnx.irishandheld.kiosk.d3",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v509/app-posD3-debug.apk",
-  "sha256": "134ddf3782dbe23af8a9a5e2ffae03e6612899b3378ddf354a0deaa84f254a86",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v511/app-posD3-debug.apk",
+  "sha256": "09b8d90b4ed95c28097ae27df28880ba258c63a7be441b03069e0b6516b01112",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• เติมเงินผูก LINE ก่อน · หน้าสแกน LINE ใหม่ · หน้าหลังจ่ายเงินใหม่"
+  "changelog": "• ฉากคริสต์มาสและปีใหม่ที่หน้าจอพัก"
 }
