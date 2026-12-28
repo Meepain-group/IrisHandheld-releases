@@ -1,11 +1,11 @@
 {
-  "versionCode": 511,
-  "versionName": "0.1.511-posD3",
+  "versionCode": 513,
+  "versionName": "0.1.513-posD3",
   "applicationId": "com.aboutyoucnx.irishandheld.kiosk.d3",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v511/app-posD3-debug.apk",
-  "sha256": "09b8d90b4ed95c28097ae27df28880ba258c63a7be441b03069e0b6516b01112",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/posd3-v513/app-posD3-debug.apk",
+  "sha256": "09be124c2ba8b546fffb0b7abbfd5884e6b5b8f50be7f51e3fcbd47a86363175",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• ฉากคริสต์มาสและปีใหม่ที่หน้าจอพัก"
+  "changelog": "• บอกเหตุผลและเวลาเปิดอีกครั้งเมื่อปิดรับฝากซัก"
 }
