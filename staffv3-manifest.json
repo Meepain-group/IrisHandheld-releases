@@ -1,11 +1,11 @@
 {
-  "versionCode": 505,
-  "versionName": "0.1.505-staffV3",
+  "versionCode": 513,
+  "versionName": "0.1.513-staffV3",
   "applicationId": "com.aboutyoucnx.irishandheld.staff",
-  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/staffv3-v505/app-staffV3-debug.apk",
-  "sha256": "79f7b949685783416cd7720e6d4eb490f4023769525b9755bff58b9f71b1d49b",
+  "apkUrl": "https://github.com/Meepain-group/IrisHandheld-releases/releases/download/staffv3-v513/app-staffV3-debug.apk",
+  "sha256": "ab874caa693fec672e62d8e38ee5124952cd4dec03d431411d376dc81d492007",
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "allowDowngrade": false,
-  "changelog": "• ปุ่มที่ล็อกอยู่ กดค้าง 2 วินาทีเพื่อปลดล็อกได้ทีละรายการ"
+  "changelog": "• แจ้งเตือนเมื่อปิดรับงานฝากซักชั่วคราว พร้อมเหตุผลและเวลาเปิดรับอีกครั้ง"
 }
